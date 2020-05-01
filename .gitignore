@@ -1,7 +1,5 @@
 .idea
 .idea/
-.vscode/
-.vscode
 .DS_Store
 node_modules
 npm-debug.log
@@ -10,3 +8,4 @@ npm-debug.log
 .terraform
 .terraform.tfstate*
 terraform.tfstate*
+config.bat
