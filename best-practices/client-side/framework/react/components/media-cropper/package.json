@@ -4,11 +4,11 @@
   "description": "Component to crop media for upload.",
   "main": "index.js",
   "scripts": {
-    "start": "webpack-dev-server --mode development",
+    "start": "node init && webpack-dev-server --mode development",
     "babel": "babel",
-    "build": "build:clean && mkdir dist && build:babel",
-    "build:babel": "babel src/components -d dist --copy-files",
-    "build:clean": "rm -rf dist",
+    "build": "node init && build:clean && mkdir dist && build:babel",
+    "build:babel": "node init && babel src/components -d dist --copy-files",
+    "build:clean": "node init && rm -rf dist",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
